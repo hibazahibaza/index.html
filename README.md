@@ -20,7 +20,7 @@
     <p><strong>How do I report a bug or suggest a feature?</strong><br>
     Send an email to the support address above with your device model, iOS version, and a short description of the issue.</p>
     <h2>Privacy Policy</h2>
-    <p>You can view our Privacy Policy <a href="https://github.com/hibazahibaza/robot-game-privacy/blob/main/index.html">here</a>.</p>
+    <p>You can view our Privacy Policy <a href="https://hibazahibaza.github.io/robot-game-privacy/">here</a>.</p>
   </div>
 
   <footer>
